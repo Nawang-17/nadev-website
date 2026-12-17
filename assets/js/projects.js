@@ -5,7 +5,7 @@
     { title: "NADEV POS", category: "Sistem kasir", description: "Dashboard penjualan sederhana untuk memantau transaksi dan stok dengan praktis.", tags: ["Dashboard", "Inventori"], art: "art--blue", image: "img/nadev-post.jpeg", demoPage: "demo-pos", demoUrl: "https://nawang-17.github.io/sistem-kasir/", href: "demo/pos.html" },
     { title: "Event Registration", category: "Pendaftaran event", description: "Halaman acara dengan detail agenda dan alur pendaftaran yang mudah diikuti.", tags: ["Form", "Event"], art: "art--peach", image: "img/event-regestration.jpeg", demoPage: "demo-event", demoUrl: "https://nawang-17.github.io/sistem-pendaftaran/index.html", href: "demo/event-registration.html" },
     { title: "Satu Hari", category: "Undangan digital", description: "Undangan personal yang hangat, mudah dibagikan, dan nyaman dibuka di ponsel.", tags: ["Undangan", "Mobile"], art: "art--lilac", href: "demo/undangan-digital.html" },
-    { title: "Grow Better", category: "Landing page", description: "Landing page fokus-konversi untuk memperkenalkan produk atau layanan.", tags: ["Branding", "CTA"], art: "", href: "demo/landing-page.html" },
+    { title: "Grow Better", category: "Landing page", description: "Landing page fokus-konversi untuk memperkenalkan produk atau layanan.", tags: ["Branding", "CTA"], art: "", image: "img/landing-page.jpeg", demoUrl: "https://nawang-17.github.io/landing-page/", href: "demo/landing-page.html" },
     { title: "Custom Website", category: "Website custom", description: "Solusi website yang dirancang mengikuti kebutuhan dan alur kerja bisnis Anda.", tags: ["Custom", "Responsive"], art: "art--blue", href: "order/index.html" }
   ];
 
